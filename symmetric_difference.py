@@ -1,3 +1,6 @@
+from math import isqrt
+
+
 def symmetric_difference(*arrays):
     counts = {}
     order = []
@@ -16,6 +19,14 @@ def symmetric_difference(*arrays):
             counts[item] += 1
 
     return [item for item in order if counts[item] % 2 == 1]
+
+
+def is_perfect_square(number):
+    if number < 0:
+        return False
+
+    root = isqrt(number)
+    return root * root == number
 
 
 print(symmetric_difference([1, 2, 3], [5, 2, 1, 4]))  # [3, 5, 4]
