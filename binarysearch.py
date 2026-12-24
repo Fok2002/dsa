@@ -27,3 +27,4 @@ print(binary_search(arr, 4))   # -1
 # Standard library equivalent for lower bound (first index >= target)
 idx = bisect_left(arr, 7)
 print(idx if idx < len(arr) and arr[idx] == 7 else -1)  # 3
+# all right .we gonna add new lines
