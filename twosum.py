@@ -13,3 +13,4 @@ def two_sum(nums, target):
 
 nums = [2, 7, 11, 15]
 print(two_sum(nums, 9))  # [0, 1]
+print(two_sum(nums, 8))  # 
