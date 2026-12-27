@@ -3,4 +3,6 @@ def reverse_word(word):
 
 
 word = "hello"
+word1 = "foksia"
 print(reverse_word(word))  # "olleh"
+print(reverse_word(word1))
