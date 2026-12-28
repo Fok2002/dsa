@@ -5,4 +5,4 @@ def reverse_word(word):
 word = "hello"
 word1 = "foksia"
 print(reverse_word(word))  # "olleh"
-print(reverse_word(word1))
+print(reverse_word(word1)) # "aiskof"
